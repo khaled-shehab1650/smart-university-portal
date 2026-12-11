@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>جامعة عدن - كلية الهندسة | المساعد الذكي AIaaS</title>
+  <link rel="stylesheet" href="style.css?v=2.5" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <div class="logo-icon">🏛️</div>
+      <div>
+        <div class="brand-title" data-i18n="brandTitle">جامعة عدن - كلية الهندسة</div>
+        <div class="brand-subtitle" data-i18n="brandSubtitle">بوابة الطالب - الذكاء الاصطناعي كخدمة (AIaaS)</div>
+      </div>
+    </div>
+    <div class="nav-actions">
+      <!-- Language Toggle Button -->
+      <button id="langToggleBtn" class="lang-btn" title="اللغة العربية">
+        <span id="langIcon">🌐</span>
+        <span id="langLabel">العربية</span>
+      </button>
+
+      <div class="user-selector">
+        <label for="studentSelect" data-i18n="activeStudent">الطالب الحالي:</label>
+        <select id="studentSelect">
+          <optgroup label="Group B">
+            <option value="225033" selected>خالد شهاب محمد أحمد (225033) - Group B</option>
+            <option value="225003">محمد محسن علي حسين (225003) - Group B</option>
+            <option value="225012">فاروق ثابت فاضل عاطف (225012) - Group B</option>
+            <option value="225017">حفصة أحمد صالح أحمد (225017) - Group B</option>
+            <option value="225018">ياسين عبدالرزاق حسين هيثم (225018) - Group B</option>
+            <option value="225027">فاتن عبدالرحمن أحمد عبده حمادي (225027) - Group B</option>
+            <option value="225032">يوسف مصطفى صالح علي محمد (225032) - Group B</option>
+            <option value="225048">إيمان فؤاد طارش سيف (225048) - Group B</option>
+            <option value="225051">رغد فهمي عبدالواحد محمد (225051) - Group B</option>
+            <option value="225054">عمرو خالد حمود صالح (225054) - Group B</option>
+            <option value="225069">دلال رامي عبده علي قائد (225069) - Group B</option>
+            <option value="226055">ابتهال مختار عبدالوارث محمد (226055) - Group B</option>
+            <option value="226070">أبرار محمود أحمد عياش الهلالي (226070) - Group B</option>
+            <option value="225501">مروى خالد سعيد عبدالرحمن (225501) - Group B</option>
+            <option value="205052">أشواق عبدالله شوقي أحمد ذعقاري (205052) - Group B</option>
+            <option value="215027">زيد عامر محمد حسن (215027) - Group B</option>
+            <option value="225001">عائشة عدنان محمد ناصر (225001) - Group B</option>
+            <option value="225010">دعاء صالح حمود محسن علي (225010) - Group B</option>
+            <option value="225020">صلاح صالح محمد عبدالله (225020) - Group B</option>
+            <option value="225028">منى محمد ناصر علي سعيد (225028) - Group B</option>
+            <option value="225049">رانيا عبدالرحمن علي ناشر (225049) - Group B</option>
+            <option value="225053">بشير محسن محمد محسن (225053) - Group B</option>
+            <option value="225058">يعقوب قاسم سعيد أحمد (225058) - Group B</option>
+            <option value="225059">عبدالله صالح مثنى أحمد (225059) - Group B</option>
+            <option value="225065">عبدالله عبدالفتاح حيدرة حسين (225065) - Group B</option>
+            <option value="225071">إيمان عبدالحكيم أحمد سعيد (225071) - Group B</option>
+            <option value="225504">نورة مأمون عبدالله سلطان (225504) - Group B</option>
+            <option value="225506">نور هشام طه موسى البرعم (225506) - Group B</option>
+          </optgroup>
+          <optgroup label="Group A">
+            <option value="225002">أحمد قاسم محمد عبدالقادر (225002) - Group A</option>
+            <option value="225005">فاطمة حسين مثنى اسكندر (225005) - Group A</option>
+            <option value="225011">عمرو خالد ياسين عبدالله (225011) - Group A</option>
+            <option value="225015">عبدالملك فائز عبدالملك (225015) - Group A</option>
+            <option value="225016">حسن صالح حسين محمد البوبك (225016) - Group A</option>
+            <option value="225019">مشير أحمد محمد مرشد (225019) - Group A</option>
+            <option value="225026">ريدان عبدالحكيم محمد فارع (225026) - Group A</option>
+            <option value="225037">نور نصر قاسم صالح الخجقي (225037) - Group A</option>
+            <option value="225043">نسمة نواز عبدالملك عبدالكريم (225043) - Group A</option>
+            <option value="225045">آفاق عبدالحبيب ياسين علي (225045) - Group A</option>
+            <option value="225057">محمد نبيل محمد قاسم (225057) - Group A</option>
+            <option value="226028">خديجة زكي كرامة سالم (226028) - Group A</option>
+            <option value="226058">آية محمد سالم محمد (226058) - Group A</option>
+            <option value="225503">عمر صالح عمر صالح (225503) - Group A</option>
+          </optgroup>
+        </select>
+      </div>
+
+      <!-- AI Model Selector in Navbar -->
+      <div class="model-selector-nav" style="display: none !important;">
+        <label for="navModelSelect" class="model-nav-label" data-i18n="modelNavLabel">محرك الذكاء:</label>
+        <select id="navModelSelect" class="nav-model-select">
+          <!-- Populated dynamically via JS -->
+        </select>
+      </div>
+      <span class="badge aiaas-badge" id="navModelBadge" data-i18n="aiaasBadge">⚡ سحابة الذكاء AIaaS</span>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <div class="main-layout">
+    <!-- Left Column: Student Information System & Campus Cards -->
+    <main class="content-area">
+      <!-- Welcome Hero Banner -->
+      <section class="hero-card">
+        <div class="hero-text">
+          <h1 id="heroGreeting">أهلاً بك، خالد شهاب محمد أحمد!</h1>
+          <p data-i18n="heroSubtitle">مساعدك الأكاديمي الذكي لكلية الهندسة بجامعة عدن جاهز لمساعدتك في المعدلات، الجداول، الرسوم بالريال اليمني، متطلبات المقررات وخدمات الكلية 24/7.</p>
+        </div>
+        <div class="system-status-indicator">
+          <span class="status-dot"></span>
+          <span data-i18n="aiOnline">الذكاء الاصطناعي متصل ⚡</span>
+        </div>
+      </section>
+
+      <!-- Student ID Search Box -->
+      <section class="search-section">
+        <div class="search-box">
+          <div class="search-icon">🔍</div>
+          <input
+            type="text"
+            id="studentSearchInput"
+            data-i18n-placeholder="searchPlaceholder"
+            placeholder="ابحث برقم القيد (مثال: 225033 أو 225002)..."
+            autocomplete="off"
+            maxlength="10"
+          />
+          <button id="studentSearchBtn" class="search-btn">
+            <span data-i18n="searchBtn">بحث</span>
+          </button>
+        </div>
+        <!-- Search Result Card -->
+        <div class="search-result-card" id="searchResultCard" style="display:none;">
+          <div class="search-result-header">
+            <div class="search-result-avatar" id="srAvatar">👤</div>
+            <div class="search-result-title">
+              <div class="sr-name" id="srName">—</div>
+              <div class="sr-id" id="srId">—</div>
+            </div>
+            <div class="sr-status-badge" id="srStatusBadge">—</div>
+          </div>
+          <div class="search-result-grid">
+            <div class="sr-item">
+              <span class="sr-label" data-i18n="srEmail">البريد الجامعي</span>
+              <span class="sr-value" id="srEmail">—</span>
+            </div>
+            <div class="sr-item">
+              <span class="sr-label" data-i18n="srDept">القسم العلمي</span>
+              <span class="sr-value" id="srDept">—</span>
+            </div>
+            <div class="sr-item">
+              <span class="sr-label" data-i18n="srYear">المستوى الدراسي</span>
+              <span class="sr-value" id="srYear">—</span>
+            </div>
+            <div class="sr-item">
+              <span class="sr-label" data-i18n="srGpa">المعدل التراكمي (GPA)</span>
+              <span class="sr-value sr-gpa" id="srGpa">—</span>
+            </div>
+            <div class="sr-item">
+              <span class="sr-label" data-i18n="srTuition">الرسوم المستحقة</span>
+              <span class="sr-value" id="srTuition">—</span>
+            </div>
+            <div class="sr-item">
+              <span class="sr-label" data-i18n="srDeadline">موعد السداد</span>
+              <span class="sr-value" id="srDeadline">—</span>
+            </div>
+          </div>
+          <button class="sr-chat-btn" id="srChatBtn">
+            <span>🤖</span> <span data-i18n="srAskBot">اسأل المساعد الذكي عن هذا الطالب</span>
+          </button>
+        </div>
+        <!-- Search Error -->
+        <div class="search-error" id="searchError" style="display:none;">
+          <span>⚠️</span> <span id="searchErrorMsg"></span>
+        </div>
+      </section>
+
+      <!-- Student Stats Grid -->
+      <section class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">🎓</div>
+          <div class="stat-info">
+            <span class="stat-label" data-i18n="gpaLabel">المعدل التراكمي</span>
+            <span class="stat-value" id="cardGpa">3.85 / 4.00</span>
+            <span class="stat-sub text-success" id="cardStanding">ممتاز مع مرتبة الشرف الأولى</span>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">💳</div>
+          <div class="stat-info">
+            <span class="stat-label" data-i18n="tuitionLabel">الرسوم المتبقية</span>
+            <span class="stat-value" id="cardTuition">50,000 ر.ي</span>
+            <span class="stat-sub text-warning" id="cardTuitionStatus">مدفوع جزئياً</span>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">📚</div>
+          <div class="stat-info">
+            <span class="stat-label" data-i18n="programLabel">القسم الأكاديمي</span>
+            <span class="stat-value" id="cardDept">هندسة تكنولوجيا المعلومات</span>
+            <span class="stat-sub" id="cardYear">المستوى الرابع</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Multi-Model AIaaS Engine Hub Section -->
+      <section class="portal-section models-hub-section" id="modelsHubSection" style="display: none !important;">
+        <div class="section-header models-header-flex">
+          <div>
+            <div class="models-title-row">
+              <span class="models-sparkle-icon">✨</span>
+              <h2 data-i18n="modelsHubTitle">قائمة محركات الذكاء الاصطناعي السحابية (AIaaS)</h2>
+              <span class="models-count-pill" id="modelsCountBadge">29 نموذجاً ذكياً</span>
+            </div>
+            <p class="section-desc" data-i18n="modelsHubDesc">تبديل فوري وسلس بين أقوى 29 محرك ذكاء اصطناعي سحابي لمعالجة استفسارات كلية الهندسة - جامعة عدن.</p>
+          </div>
+          <!-- View switcher: List is default -->
+          <div class="models-controls-row">
+            <div class="models-view-toggle" id="modelsViewToggle">
+              <button class="view-btn active" id="btnViewList" data-view="list" title="عرض كقائمة">
+                <span>📋</span> <span data-i18n="viewList">قائمة المحركات</span>
+              </button>
+              <button class="view-btn" id="btnViewGrid" data-view="grid" title="عرض كشبكة">
+                <span>🔲</span> <span data-i18n="viewGrid">شبكة</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filter tabs & quick search bar -->
+        <div class="models-list-toolbar">
+          <div class="models-search-box">
+            <span class="ms-search-icon">🔍</span>
+            <input type="text" id="modelsSearchInput" placeholder="ابحث في قائمة المحركات الذكية (مثال: جيميني، ديب سيك، كلود، كود، استدلال)..." data-i18n-placeholder="modelsSearchPlaceholder" />
+          </div>
+          <div class="models-filter-tabs" id="modelsFilterTabs">
+            <button class="filter-tab active" data-filter="all" data-i18n="tabAll">جميع المحركات (29)</button>
+            <button class="filter-tab" data-filter="reasoning" data-i18n="tabReasoning">الاستدلال والتفكير</button>
+            <button class="filter-tab" data-filter="fast" data-i18n="tabFast">الفائقة السرعة</button>
+            <button class="filter-tab" data-filter="code" data-i18n="tabCode">البرمجة والأكواد</button>
+            <button class="filter-tab" data-filter="general" data-i18n="tabGeneral">العامة وثنائية اللغة</button>
+            <button class="filter-tab" data-filter="webhook" data-i18n="tabWebhook">Dialogflow الرسمي</button>
+          </div>
+        </div>
+
+        <!-- Models Container: List view by default -->
+        <div class="models-grid list-view" id="modelsGrid">
+          <!-- Dynamically populated by app.js as list rows -->
+        </div>
+      </section>
+
+      <!-- Campus Services -->
+      <section class="portal-section">
+        <div class="section-header">
+          <h2 data-i18n="campusTitle">خدمات كلية الهندسة وقاعدة المعرفة الذكية</h2>
+          <span class="section-tag" data-i18n="campusTag">متكامل عبر نيات Dialogflow والذكاء السحابي</span>
+        </div>
+        <div class="services-grid">
+          <div class="service-box" id="svcLibrary" onclick="sendQuickPromptI18n('library')">
+            <div class="service-box-icon">📖</div>
+            <h3 data-i18n="svc1Title">مكتبة كلية الهندسة</h3>
+            <p data-i18n="svc1Desc">مواعيد الدوام بحرم مدينة الشعب، قاعات المطالعة، شروط استعارة الكتب والمراجع الهندسية.</p>
+            <span class="action-link" data-i18n="svc1Link">← اسأل المساعد</span>
+          </div>
+
+          <div class="service-box" id="svcPrereqs" onclick="sendQuickPromptI18n('prereqs')">
+            <div class="service-box-icon">🤖</div>
+            <h3 data-i18n="svc2Title">مقررات ومناهج الهندسة</h3>
+            <p data-i18n="svc2Desc">المتطلبات السابقة، عدد الساعات المعتمدة، والمدرسين لمقررات IT304 و AI401 و CS204 و EE203.</p>
+            <span class="action-link" data-i18n="svc2Link">← استعلام عن المقررات</span>
+          </div>
+
+          <div class="service-box" id="svcSchedule" onclick="sendQuickPromptI18n('schedule')">
+            <div class="service-box-icon">📅</div>
+            <h3 data-i18n="svc3Title">جدول المحاضرات والمختبرات</h3>
+            <p data-i18n="svc3Desc">مواعيد المحاضرات الأسبوعية، القاعات الدراسية، ومختبرات الحاسوب وسيسكو بمدينة الشعب.</p>
+            <span class="action-link" data-i18n="svc3Link">← عرض الجدول الدراسي</span>
+          </div>
+
+          <div class="service-box" id="svcAdmissions" onclick="sendQuickPromptI18n('admissions')">
+            <div class="service-box-icon">🏛️</div>
+            <h3 data-i18n="svc4Title">القبول والتنسيق والرسوم</h3>
+            <p data-i18n="svc4Desc">نسب القبول، امتحانات المفاضلة، رسوم التعليم الموازي والنفقة الخاصة وطرق السداد المعتمدة.</p>
+            <span class="action-link" data-i18n="svc4Link">← استعراض شروط القبول</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- AIaaS Architecture Card -->
+      <section class="aiaas-info-card">
+        <div class="aiaas-header">
+          <div class="icon-bulb">💡</div>
+          <div>
+            <h3 data-i18n="aiaasTitle">النموذج المعماري للذكاء الاصطناعي كخدمة (AIaaS)</h3>
+            <p data-i18n="aiaasDesc">كيف يطبق المشروع الذكاء الاصطناعي السحابي في خدمة طلاب كلية الهندسة - جامعة عدن:</p>
+          </div>
+        </div>
+        <div class="aiaas-steps">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h4 data-i18n="step1Title">فهم واستيعاب اللغة (NLU)</h4>
+            <p data-i18n="step1Desc">تحليل استفسار الطالب بالعربية الفصحى أو الإنجليزية واستخراج النية والكيانات الأكاديمية.</p>
+          </div>
+          <div class="step-arrow">←</div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h4 data-i18n="step2Title">تنفيذ Webhook آمن (FastAPI)</h4>
+            <p data-i18n="step2Desc">معالجة سريعة لطلبات الـ API والاستعلام الدقيق من قاعدة بيانات شؤون الطلاب واللوائح.</p>
+          </div>
+          <div class="step-arrow">←</div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h4 data-i18n="step3Title">استجابة ذكية فورية</h4>
+            <p data-i18n="step3Desc">حقن سجلات الطالب (المعدل، الرسوم، الجداول) في رد محادثة طبيعي ودقيق باللغة العربية.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Right Column: Interactive Conversational Assistant -->
+    <aside class="chat-sidebar">
+      <div class="chat-container">
+        <!-- Chat Header -->
+        <div class="chat-header">
+          <div class="chat-agent-info">
+            <div class="agent-avatar" id="chatAgentAvatar">🤖</div>
+            <div>
+              <div class="agent-name" data-i18n="botName">المساعد الذكي - كلية الهندسة</div>
+              <div class="agent-sub"><span class="pulse-indicator"></span> <span data-i18n="botReady">متصل وجاهز للمساعدة</span></div>
+            </div>
+          </div>
+          <button class="clear-btn" id="clearChatBtn" title="إعادة تعيين المحادثة">🔄</button>
+        </div>
+
+        <!-- Active AI Model Bar in Chat -->
+        <div class="chat-model-banner" id="chatModelBanner" style="display: none !important;">
+          <div class="chat-model-left">
+            <span class="chat-model-status-dot"></span>
+            <span class="chat-model-icon" id="chatModelIcon">⚡</span>
+            <div class="chat-model-text">
+              <span class="chat-model-title" id="chatModelName">محرك الذكاء الاصطناعي الأكاديمي</span>
+              <span class="chat-model-cloud" id="chatModelCloud">جامعة عدن - كلية الهندسة AIaaS</span>
+            </div>
+          </div>
+          <span class="chat-model-badge" id="chatModelBadge">نشط</span>
+        </div>
+
+        <!-- Quick Prompt Chips in Arabic -->
+        <div class="chips-container">
+          <button class="chip" id="chip1" onclick="sendQuickPromptI18n('gpa')">🎓 <span data-i18n="chip1">معدلي التراكمي</span></button>
+          <button class="chip" id="chip2" onclick="sendQuickPromptI18n('sunday')">📅 <span data-i18n="chip2">محاضرات الأحد</span></button>
+          <button class="chip" id="chip3" onclick="sendQuickPromptI18n('tuition')">💳 <span data-i18n="chip3">رسوم كلية الهندسة</span></button>
+          <button class="chip" id="chip4" onclick="sendQuickPromptI18n('curriculum')">📚 <span data-i18n="chip4">المقررات والخطة</span></button>
+          <button class="chip" id="chip5" onclick="sendQuickPromptI18n('prereqs')">🔍 <span data-i18n="chip5">مقرر الذكاء AI401</span></button>
+          <button class="chip" id="chip6" onclick="sendQuickPromptI18n('library')">🏛️ <span data-i18n="chip6">مكتبة الكلية</span></button>
+        </div>
+
+        <!-- Chat Messages Area -->
+        <div class="chat-messages" id="chatMessages">
+          <div class="message bot-message">
+            <div class="bubble">
+              <p data-i18n="welcomeMsg1">أهلاً وسهلاً بك! 👋 أنا المساعد الأكاديمي الذكي لكلية الهندسة - جامعة عدن.</p>
+              <p data-i18n="welcomeMsg2">يمكنك سؤالي باللغة العربية عن معدلك التراكمي، جدول المحاضرات والقاعات، الرسوم الدراسية بالريال اليمني، متطلبات المقررات والمناهج، أو لوائح الكلية والمكتبة!</p>
+            </div>
+            <div class="message-meta">المساعد الذكي • <span data-i18n="justNow">الآن</span></div>
+          </div>
+        </div>
+
+        <!-- Chat Input Form -->
+        <form class="chat-input-bar" id="chatForm">
+          <input
+            type="text"
+            id="chatInput"
+            data-i18n-placeholder="inputPlaceholder"
+            placeholder="اكتب سؤالك هنا (مثلاً: كم معدلي؟ أو ما هو جدولي يوم الأحد؟)..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit" id="sendBtn" title="إرسال السؤال">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </aside>
+  </div>
+
+  <script src="app.js?v=2.5"></script>
+</body>
+</html>
